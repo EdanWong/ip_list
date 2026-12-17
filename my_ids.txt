@@ -19398,3 +19398,4 @@
 104.22.109.42 Malicious Activity (CloudFlare)
 104.23.170.80 Malicious Activity (CloudFlare)
 172.71.247.192 Malicious Activity (CloudFlare)
+104.22.66.194 | Malicious Activity (CloudFlare)
